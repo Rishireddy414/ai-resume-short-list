@@ -1,0 +1,7 @@
+com\airesume\service\FileExtractionService.class
+com\airesume\service\AiGenerationService.class
+com\airesume\model\BulkShortlistResponse.class
+com\airesume\controller\ResumeController.class
+com\airesume\model\ShotListResponse$Shot.class
+com\airesume\AiResumeApplication.class
+com\airesume\model\ShotListResponse.class

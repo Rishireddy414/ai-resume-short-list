@@ -1,0 +1,3 @@
+﻿Name: John Doe
+Role: Software Engineer
+Skills: Java, React
