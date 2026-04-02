@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Upload, FileText, Camera, Video, Sparkles, CheckCircle, AlertCircle, X, ChevronRight, Trophy } from 'lucide-react';
-import Navbar from './components/Navbar.tsx';
+import Navbar from './components/Navbar';
 // @ts-ignore
 import './index.css';
 
@@ -63,8 +63,10 @@ function App() {
     });
     formData.append('skills', targetSkills);
 
+    // @ts-ignore
+    const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080';
     try {
-      const response = await fetch('http://localhost:8080/api/upload', {
+      const response = await fetch(`${apiBaseUrl}/api/upload`, {
         method: 'POST',
         body: formData,
       });
